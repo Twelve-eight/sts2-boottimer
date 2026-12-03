@@ -4,7 +4,7 @@
 
 > **English**: Diagnostic-only observer that logs monotonic boot milestones and per-mod load timings (`TryLoadMod`, localization, preload sessions, `main-menu-visible`, `sts-performance-v1`) to `godot.log` without mutating gameplay or saves.
 
-- **Current Version**: `0.2.1`（rebuilt & verified against Slay the Spire 2 **`v0.114.0`**, `min_game_version: 0.113.0`）
+- **Current Version**: `0.2.1`（built & verified against Slay the Spire 2 **`v0.114.0`**; `min_game_version: 0.113.0` is retained from earlier releases and **has not been runtime-verified on pre-`0.114.0` hosts (`[U]`)** — players on older game builds should upgrade to `v0.114.0` if load issues occur）
 - **Steam Workshop**: [3846650308](https://steamcommunity.com/sharedfiles/filedetails/?id=3846650308)
 - **Runtime Dependencies**: 无（不依赖 BaseLib）
 
